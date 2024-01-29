@@ -1,0 +1,10 @@
+.env
+/valory-application
+explanation.md
+Agent-instruct.ipynb
+Agent.ipynb
+submission.ipynb
+Ollama-darwin.zip
+/Ollama.app
+.ipynb_checkpoints
+.DS_Store
