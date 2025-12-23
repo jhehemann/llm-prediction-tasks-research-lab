@@ -1,10 +1,10 @@
 .env
-/valory-application
-explanation.md
-Agent-instruct.ipynb
-Agent.ipynb
-submission.ipynb
-Ollama-darwin.zip
-/Ollama.app
+.venv/
+venv/
+env/
+ENV/
+
 .ipynb_checkpoints
+__pycache__/
+*.pyc
 .DS_Store
